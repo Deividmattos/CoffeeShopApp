@@ -7,4 +7,9 @@ public partial class MenuPage : ContentPage
     {
         InitializeComponent();
     }
+
+    private async void OnHotDrinksClicked(object sender, EventArgs e)
+    {
+        await Shell.Current.GoToAsync(nameof(HotDrinksPage));
+    }
 }

@@ -24,12 +24,13 @@
                 HorizontalOptions="Center" />
 
             <Button
-                Text="Hot Drinks"
-                FontSize="20"
-                HeightRequest="80"
-                BackgroundColor="#5B2C83"
-                TextColor="White"
-                CornerRadius="15" />
+               Text="Hot Drinks"
+               FontSize="20"
+               HeightRequest="80"
+               BackgroundColor="#5B2C83"
+               TextColor="White"
+               CornerRadius="15"
+               Clicked="OnHotDrinksClicked" />
 
             <Button
                 Text="Food"

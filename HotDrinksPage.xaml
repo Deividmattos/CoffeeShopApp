@@ -1,0 +1,126 @@
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="CoffeeShopApp.HotDrinksPage"
+    Title="Hot Drinks"
+    BackgroundColor="#FFF8F0">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="20"
+            Spacing="20">
+
+            <Label
+                Text="☕ Hot Drinks"
+                FontSize="30"
+                FontAttributes="Bold"
+                TextColor="#4B2E2B"
+                HorizontalOptions="Center" />
+
+            <Label
+                Text="Choose your favourite hot drink"
+                FontSize="16"
+                TextColor="#765548"
+                HorizontalOptions="Center" />
+
+            <!-- Espresso -->
+            <Frame
+                BackgroundColor="White"
+                CornerRadius="15"
+                Padding="15">
+
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Espresso"
+                           FontSize="20"
+                           TextColor="#4B2E2B"
+                           FontAttributes="Bold" />
+
+                    <Label Text="€2.50"
+                           FontSize="17"
+                           TextColor="#765548" />
+
+                    <Stepper
+                        Minimum="0"
+                        Maximum="10"
+                        Increment="1"
+                        Value="0" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Cappuccino -->
+            <Frame
+                BackgroundColor="White"
+                CornerRadius="15"
+                Padding="15">
+
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Cappuccino"
+                           FontSize="20"
+                           TextColor="#4B2E2B"
+                           FontAttributes="Bold" />
+
+                    <Label Text="€3.50"
+                           FontSize="17"
+                           TextColor="#765548" />
+
+                    <Stepper
+                        Minimum="0"
+                        Maximum="10"
+                        Increment="1"
+                        Value="0" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Latte -->
+            <Frame
+                BackgroundColor="White"
+                CornerRadius="15"
+                Padding="15">
+
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Latte"
+                           FontSize="20"
+                           TextColor="#4B2E2B"
+                           FontAttributes="Bold" />
+
+                    <Label Text="€3.80"
+                           FontSize="17"
+                           TextColor="#765548" />
+
+                    <Stepper
+                        Minimum="0"
+                        Maximum="10"
+                        Increment="1"
+                        Value="0" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Hot Chocolate -->
+            <Frame
+                BackgroundColor="White"
+                CornerRadius="15"
+                Padding="15">
+
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Hot Chocolate"
+                           FontSize="20"
+                           TextColor="#4B2E2B"
+                           FontAttributes="Bold" />
+
+                    <Label Text="€3.50"
+                           FontSize="17"
+                           TextColor="#765548" />
+
+                    <Stepper
+                        Minimum="0"
+                        Maximum="10"
+                        Increment="1"
+                        Value="0" />
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
