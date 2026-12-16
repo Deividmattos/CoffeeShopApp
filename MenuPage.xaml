@@ -1,0 +1,53 @@
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="CoffeeShopApp.MenuPage"
+    Title="Coffee Shop"
+    BackgroundColor="#FFF8F0">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="25"
+            Spacing="20">
+
+            <Label
+                Text="☕ Coffee Shop"
+                FontSize="32"
+                FontAttributes="Bold"
+                TextColor="#4B2E2B"
+                HorizontalOptions="Center" />
+
+            <Label
+                Text="What would you like today?"
+                FontSize="18"
+                TextColor="#765548"
+                HorizontalOptions="Center" />
+
+            <Button
+                Text="Hot Drinks"
+                FontSize="20"
+                HeightRequest="80"
+                BackgroundColor="#5B2C83"
+                TextColor="White"
+                CornerRadius="15" />
+
+            <Button
+                Text="Food"
+                FontSize="20"
+                HeightRequest="80"
+                BackgroundColor="#8B5E3C"
+                TextColor="White"
+                CornerRadius="15" />
+
+            <Button
+                Text="Cold Drinks"
+                FontSize="20"
+                HeightRequest="80"
+                BackgroundColor="#547C8C"
+                TextColor="White"
+                CornerRadius="15" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
