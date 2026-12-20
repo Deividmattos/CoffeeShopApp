@@ -7,4 +7,9 @@ public partial class HotDrinksPage : ContentPage
     {
         InitializeComponent();
     }
+
+    private void OnEspressoQuantityChanged(object sender, ValueChangedEventArgs e)
+    {
+        EspressoQuantityLabel.Text = $"Quantity: {e.NewValue:F0}";
+    }
 }

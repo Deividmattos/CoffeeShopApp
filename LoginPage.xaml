@@ -2,8 +2,18 @@
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     x:Class="CoffeeShopApp.LoginPage"
-    Title="Welcome"
-    BackgroundColor="#FFF8F0">
+    BackgroundColor="#EAD6BE">
+    <Shell.TitleView>
+        <Label
+            Text="Welcome"
+            FontSize="20"
+            FontAttributes="Bold"
+            TextColor="#4B2E2B"
+            HorizontalOptions="Center"
+            VerticalOptions="Center"
+            HorizontalTextAlignment="Center"/>
+    </Shell.TitleView>
+
 
     <ScrollView>
         <VerticalStackLayout
@@ -11,37 +21,28 @@
             Spacing="20"
             VerticalOptions="Center">
 
-            <Label
-                Text="☕"
-                FontSize="75"
-                HorizontalOptions="Center" />
 
-            <Label
-                Text="Coffee Shop"
-                FontSize="34"
-                FontAttributes="Bold"
-                TextColor="#4B2E2B"
-                HorizontalOptions="Center" />
-
-            <Label
-                Text="Welcome back!"
-                FontSize="20"
-                TextColor="#765548"
-                HorizontalOptions="Center" />
+            <Image
+                Source="coffee_login_header.png"
+                Aspect="AspectFill"
+                HeightRequest="220"
+                HorizontalOptions="Fill"/>
 
             <Entry
                 x:Name="EmailEntry"
                 Placeholder="Email address"
                 Keyboard="Email"
                 BackgroundColor="White"
-                TextColor="#333333" />
+                TextColor="#333333"/>
 
             <Entry
                 x:Name="PasswordEntry"
                 Placeholder="Password"
                 IsPassword="True"
                 BackgroundColor="White"
-                TextColor="#333333" />
+                TextColor="#333333"/>
+
+
 
             <Button
                 Text="LOGIN"
@@ -49,13 +50,22 @@
                 TextColor="White"
                 CornerRadius="12"
                 HeightRequest="55"
-                Clicked="OnLoginClicked" />
+                Clicked="OnLoginClicked"/>
+
+            <Button
+                Text="Forgot your password?"
+                TextColor="#5B2C83"
+                BackgroundColor="Transparent"
+                FontSize="14"
+                HorizontalOptions="End"
+                Padding="0"
+                Clicked="OnForgotPasswordClicked"/>
 
             <Label
                 x:Name="MessageLabel"
                 Text=""
                 TextColor="Red"
-                HorizontalOptions="Center" />
+                HorizontalOptions="Center"/>
 
         </VerticalStackLayout>
     </ScrollView>
