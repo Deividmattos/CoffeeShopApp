@@ -1,16 +1,28 @@
-﻿using Microsoft.Extensions.DependencyInjection;
+﻿
+using Microsoft.Extensions.DependencyInjection;
+using CoffeeShopApp.Data;
 
 namespace CoffeeShopApp;
 
 public partial class App : Application
 {
-	public App()
-	{
-		InitializeComponent();
-	}
+    private readonly AppDatabase _database;
 
-	protected override Window CreateWindow(IActivationState? activationState)
-	{
-		return new Window(new AppShell());
-	}
+    public App(AppDatabase database)
+    {
+        InitializeComponent();
+        _database = database;
+    }
+
+    protected override Window CreateWindow(IActivationState? activationState)
+    {
+        return new Window(new AppShell());
+    }
+
+    protected override async void OnStart()
+    {
+        base.OnStart();
+
+        await _database.InitializeAsync();
+    }
 }

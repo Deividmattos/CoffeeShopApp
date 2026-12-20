@@ -1,0 +1,71 @@
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="CoffeeShopApp.RegisterPage"
+    Title="Register"
+    BackgroundColor="#F1F3F2">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30"
+            Spacing="18"
+            VerticalOptions="Center">
+
+            <Label
+                Text="Create Account"
+                FontSize="28"
+                FontAttributes="Bold"
+                TextColor="white"
+                HorizontalOptions="Center" />
+
+            <Entry
+                x:Name="FullNameEntry"
+                Placeholder="Full Name"
+                BackgroundColor="White"
+                TextColor="#333333" />
+
+            <Entry
+                x:Name="EmailEntry"
+                Placeholder="Email Address"
+                Keyboard="Email"
+                BackgroundColor="White"
+                TextColor="#333333" />
+
+            <Entry
+                x:Name="PasswordEntry"
+                Placeholder="Password"
+                IsPassword="True"
+                BackgroundColor="White"
+                TextColor="#333333" />
+
+            <Entry
+                x:Name="ConfirmPasswordEntry"
+                Placeholder="Confirm Password"
+                IsPassword="True"
+                BackgroundColor="White"
+                TextColor="#333333" />
+
+            <Button
+                Text="REGISTER"
+                BackgroundColor="#5B2C83"
+                TextColor="White"
+                CornerRadius="12"
+                HeightRequest="55"
+                Clicked="OnRegisterClicked" />
+
+            <Button
+                Text="Back to Login"
+                BackgroundColor="Transparent"
+                TextColor="#5B2C83"
+                Clicked="OnBackToLoginClicked" />
+
+            <Label
+                x:Name="MessageLabel"
+                Text=""
+                TextColor="Red"
+                HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
