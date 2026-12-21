@@ -19,11 +19,18 @@ public partial class LoginPage : ContentPage
             .GetRequiredService<AuthService>();
     }
 
-    private async void OnLoginClicked(object sender, EventArgs e)
-    {
-        string email = EmailEntry.Text ?? string.Empty;
-        string password = PasswordEntry.Text ?? string.Empty;
 
+private async void OnLoginClicked(object sender, EventArgs e)
+{
+    string email = EmailEntry.Text ?? string.Empty;
+    string password = PasswordEntry.Text ?? string.Empty;
+
+    // Clear the login fields immediately
+    EmailEntry.Text = string.Empty;
+    PasswordEntry.Text = string.Empty;
+
+    try
+    {
         var result = await _authService.LoginAsync(email, password);
 
         if (!result.Success)
@@ -38,6 +45,14 @@ public partial class LoginPage : ContentPage
 
         await Shell.Current.GoToAsync(nameof(MenuPage));
     }
+    finally
+    {
+        // Clear temporary credential values
+        email = string.Empty;
+        password = string.Empty;
+    }
+}
+
 
     private async void OnForgotPasswordClicked(object sender, EventArgs e)
     {
