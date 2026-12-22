@@ -1,98 +1,109 @@
+
 <ContentPage
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     x:Class="CoffeeShopApp.LoginPage"
-    BackgroundColor="#F1F3F2"
+    BackgroundColor="#2B101B"
     Shell.NavBarIsVisible="False">
 
-    <Grid>
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="29,65,29,30"
+            Spacing="20">
 
-        <!-- Background image covering the entire app page -->
-        <Image
-            Source="coffee_login_header.png"
-            Aspect="AspectFill"
-            HorizontalOptions="Fill"
-            VerticalOptions="Fill"/>
+            <!-- Welcome -->
+            <Label
+                Text="Welcome"
+                FontSize="24"
+                TextColor="White"
+                HorizontalOptions="Center"
+                Margin="0,0,0,22"/>
 
-        <!-- Cream overlay -->
-        <BoxView
-            Color="#FF510923"
-            Opacity="0.35"/>
+            <!-- Coffee Image -->
+            <Image
+                Source="coffee_login_header.png"
+                Aspect="AspectFill"
+                HeightRequest="140"
+                HorizontalOptions="Fill"
+                Margin="0,0,0,23"/>
 
-        <ScrollView>
-            <VerticalStackLayout
-                Padding="30"
-                Spacing="20"
-                VerticalOptions="Center">
 
-                <!-- Welcome centered -->
-                <Label
-                    Text="Welcome"
-                    FontSize="26"
-                    FontAttributes="Bold"
-                    TextColor="White"
-                    HorizontalOptions="Center"
-                    HorizontalTextAlignment="Center"/>
+<!-- Email -->
+<VerticalStackLayout Spacing="0" Margin="0,10,0,10">
+    <Entry
+        x:Name="EmailEntry"
+        Placeholder="Email address"
+        Keyboard="Email"
+        BackgroundColor="Transparent"
+        TextColor="#FFF4E9"
+        PlaceholderColor="#D8BFC5"
+        HeightRequest="45"
+        Margin="0"
+        />
 
-                <Image
-                    Source="coffee_login_header.png"
-                    Aspect="AspectFit"
-                    HeightRequest="220"
-                    HorizontalOptions="Fill"/>
+    <BoxView
+        HeightRequest="1"
+        Color="#D8BFC5"
+        HorizontalOptions="Fill"/>
+</VerticalStackLayout>
 
-                <!-- Email -->
-                <Entry
-                    x:Name="EmailEntry"
-                    Placeholder="Email address"
-                    Keyboard="Email"
-                    BackgroundColor="#F7EFE5"
-                    TextColor="#4B2E2B"
-                    PlaceholderColor="#765548"
-                    HeightRequest="55"/>
+<!-- Password -->
+<VerticalStackLayout Spacing="0" Margin="0,10,0,10">
+    <Entry
+        x:Name="PasswordEntry"
+        Placeholder="Password"
+        IsPassword="True"
+        BackgroundColor="Transparent"
+        TextColor="#FFF4E9"
+        PlaceholderColor="#D8BFC5"
+        HeightRequest="45"
+        Margin="0"
+        />
 
-                <!-- Password -->
-                <Entry
-                    x:Name="PasswordEntry"
-                    Placeholder="Password"
-                    IsPassword="True"
-                    BackgroundColor="#F7EFE5"
-                    TextColor="#4B2E2B"
-                    PlaceholderColor="#765548"
-                    HeightRequest="55"/>
+    <BoxView
+        HeightRequest="1"
+        Color="#D8BFC5"
+        HorizontalOptions="Fill"/>
+</VerticalStackLayout>
 
-                <Button
-                    Text="LOGIN"
-                    BackgroundColor="#5B2C83"
-                    TextColor="White"
-                    CornerRadius="12"
-                    HeightRequest="55"
-                    Clicked="OnLoginClicked"/>
 
-                <Button
-                    Text="Forgot your password?"
-                    TextColor="White"
-                    BackgroundColor="Transparent"
-                    FontSize="14"
-                    HorizontalOptions="Center"
-                    Padding="5"
-                    Clicked="OnForgotPasswordClicked"/>
+            <!-- Login Button -->
+            <Button
+                Text="LOGIN"
+                BackgroundColor="#5B2C83"
+                TextColor="White"
+                CornerRadius="12"
+                HeightRequest="49"
+                Clicked="OnLoginClicked"/>
 
-                <Button
-                    Text="Create an account"
-                    BackgroundColor="Transparent"
-                    TextColor="white"
-                    FontSize="14"
-                    HorizontalOptions="Center"
-                    Clicked="OnRegisterClicked"/>
+            <!-- Forgot Password -->
+            <Button
+                Text="Forgot your password?"
+                TextColor="White"
+                BackgroundColor="Transparent"
+                FontSize="13"
+                HorizontalOptions="Center"
+                Padding="5"
+                Clicked="OnForgotPasswordClicked"/>
 
-                <Label
-                    x:Name="MessageLabel"
-                    Text=""
-                    TextColor="Red"
-                    HorizontalOptions="Center"/>
+            <!-- Register -->
+            <Button
+                Text="Create an account"
+                BackgroundColor="Transparent"
+                TextColor="White"
+                FontSize="13"
+                HorizontalOptions="Center"
+                Padding="5"
+                Clicked="OnRegisterClicked"/>
 
-            </VerticalStackLayout>
-        </ScrollView>
+            <!-- Messages -->
+            <Label
+                x:Name="MessageLabel"
+                Text=""
+                TextColor="Red"
+                HorizontalOptions="Center"/>
 
-    </Grid>
+        </VerticalStackLayout>
+    </ScrollView>
+
 </ContentPage>
